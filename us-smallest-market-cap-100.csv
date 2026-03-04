@@ -1,0 +1,101 @@
+rank,symbol,name,exchange,country,market_cap_raw,market_cap,last_sale,net_change,pct_change,ipoyear
+1,LRHC,La Rosa Holdings Corp. Common Stock,,United States,159282.00,159282.0,$0.98,-0.12,-10.909%,2023
+2,ADTX,Aditxt Inc. Common Stock,,United States,261260.00,261260.0,$0.467,-0.0135,-2.81%,2020
+3,KUST,Kustom Entertainment Inc. Common Stock,,United States,873097.00,873097.0,$1.09,-0.07,-6.034%,
+4,BJDX,Bluejay Diagnostics Inc. Common Stock,,United States,884389.00,884389.0,$1.95,-0.10,-4.878%,2021
+5,ONCO,Onconetix Inc. Common Stock,,United States,1121166.00,1121166.0,$0.721,0.0709,10.906%,2022
+6,UK,Ucommune International Ltd Ordinary Shares,,United States,1123321.00,1123321.0,$0.5299,0.0109,2.10%,2019
+7,EDBL,Edible Garden AG Incorporated Common Stock,,United States,1302172.00,1302172.0,$2.54,-0.1599,-5.922%,2022
+8,PFSA,Profusa Inc. Common Stock,,United States,1332322.00,1332322.0,$0.9801,0.0031,0.317%,
+9,GCTK,GlucoTrack Inc. Common Stock,,United States,1415791.00,1415791.0,$1.40,-0.09,-6.04%,
+10,NVVE,Nuvve Holding Corp. Common Stock,,United States,1517230.00,1517230.0,$1.03,-0.08,-7.207%,2020
+11,AREB,American Rebel Holdings Inc. Common Stock,,United States,1521735.00,1521735.0,$0.1431,-0.0039,-2.653%,
+12,ASNS,Actelis Networks Inc. Common Stock,,United States,1648519.00,1648519.0,$0.1882,-0.0004,-0.212%,2022
+13,SGN,Signing Day Sports Inc. Common Stock,,United States,1760837.00,1760837.0,$0.416,-0.074,-15.102%,2023
+14,SBEV,Splash Beverage Group Inc. (NV) Common Stock,,United States,1767378.00,1767378.0,$0.6081,0.0633,11.619%,2021
+15,UGRO,urban-gro Inc. Common Stock,,United States,1803893.00,1803893.0,$2.40,-0.10,-4.00%,
+16,FRGT,Freight Technologies Inc. Ordinary Shares,,United States,1830168.00,1830168.0,$1.17,0.00,0.00%,2017
+17,ENSC,Ensysce Biosciences Inc. Common Stock,,United States,1852477.00,1852477.0,$0.51,-0.09,-15.00%,
+18,BRTX,BioRestorative Therapies Inc. Common Stock (NV),,United States,1884332.00,1884332.0,$0.2083,-0.0055,-2.572%,
+19,CNSP,CNS Pharmaceuticals Inc. Common Stock,,United States,1885682.00,1885682.0,$3.04,-0.09,-2.875%,2019
+20,FEED,ENvue Medical Inc. Common Stock,,United States,1958717.00,1958717.0,$1.80,-0.18,-9.091%,
+21,TIVC,Tivic Health Systems Inc. Common Stock,,United States,1999153.00,1999153.0,$0.7915,-0.0185,-2.284%,2021
+22,XXII,22nd Century Group Inc. Common Stock,,United States,2025403.00,2025403.0,$3.97,-0.38,-8.736%,
+23,HCWB,HCW Biologics Inc. Common Stock,,United States,2164676.00,2164676.0,$0.66,0.11,20.00%,2021
+24,HCTI,Healthcare Triangle Inc. Common Stock,,United States,2195254.00,2195254.0,$2.90,-0.62,-17.614%,2021
+25,LYRA,Lyra Therapeutics Inc. Common Stock,,United States,2200854.00,2200854.0,$1.24,0.05,4.202%,2020
+26,BBLG,Bone Biologics Corp Common Stock,,United States,2258437.00,2258437.0,$1.258,0.068,5.714%,
+27,AUUD,Auddia Inc. Common Stock,,United States,2267450.00,2267450.0,$0.7311,-0.0489,-6.269%,2021
+28,ACON,Aclarion Inc. Common Stock,,United States,2289714.00,2289714.0,$2.68,-0.18,-6.294%,2022
+29,KIDZ,Classover Holdings Inc. Class B Common Stock,,United States,2289931.00,2289931.0,$0.0817,-0.0035,-4.108%,
+30,AEMD,Aethlon Medical Inc. Common Stock,,United States,2327745.00,2327745.0,$1.77,-0.10,-5.348%,
+31,ARTL,Artelo Biosciences Inc. Common Stock,,United States,2337249.00,2337249.0,$1.10,-0.04,-3.509%,
+32,ERNA,Ernexa Therapeutics Inc. Common Stock,,United States,2340354.00,2340354.0,$0.298,0.0177,6.315%,
+33,DRCT,Direct Digital Holdings Inc. Class A Common Stock,,United States,2375842.00,2375842.0,$0.9999,-0.0201,-1.971%,2022
+34,ADIL,Adial Pharmaceuticals Inc Common Stock,,United States,2544579.00,2544579.0,$2.29,-0.18,-7.287%,2018
+35,VTAK,Catheter Precision Inc. Common Stock,,United States,2585981.00,2585981.0,$1.55,-0.03,-1.899%,2018
+36,SHFS,SHF Holdings Inc. Class A Common Stock,,United States,2649725.00,2649725.0,$0.86,0.0405,4.942%,2021
+37,NUWE,Nuwellis Inc. Common Stock,,United States,2679666.00,2679666.0,$1.43,-0.06,-4.027%,
+38,IPW,iPower Inc. Common Stock,,United States,2737527.00,2737527.0,$2.07,-0.005,-0.241%,2021
+39,CDT,CDT Equity Inc. Common Stock,,United States,2740997.00,2740997.0,$0.62,-0.0333,-5.097%,2022
+40,WORX,SCWorx Corp. Common Stock,,United States,2825090.00,2825090.0,$0.1785,-0.1465,-45.077%,2016
+41,GOVX,GeoVax Labs Inc. Common Stock,,United States,2896307.00,2896307.0,$1.59,0.03,1.923%,
+42,SHPH,Shuttle Pharmaceuticals Holdings Inc. Common Stock,,United States,2896761.00,2896761.0,$0.8901,-0.0599,-6.305%,2022
+43,ENVB,Enveric Biosciences Inc. Common Stock,,United States,2919704.00,2919704.0,$2.10,-0.15,-6.667%,
+44,ONFO,Onfolio Holdings Inc. Common Stock,,United States,2940402.00,2940402.0,$0.5015,-0.0335,-6.262%,2022
+45,PW,Power REIT (MD) Common Stock,,United States,2983580.00,2983580.0,$0.8802,-0.0228,-2.525%,1998
+46,FLYE,Fly-E Group Inc. Common Stock,,United States,3003590.00,3003590.0,$1.84,-0.16,-8.00%,2024
+47,JAGX,Jaguar Health Inc. Common Stock,,United States,3042788.00,3042788.0,$0.6151,-0.1859,-23.208%,2015
+48,TWAV,TaoWeave Inc. Common Stock,,United States,3043963.00,3043963.0,$0.9491,0.0214,2.307%,
+49,SGLY,Singularity Future Technology Ltd. Common Stock,,United States,3092441.00,3092441.0,$0.424,0.008,1.923%,2008
+50,MEHA,Functional Brands Inc. Common Stock,,United States,3093308.00,3093308.0,$0.1895,-0.0157,-7.651%,
+51,GWAV,Greenwave Technology Solutions Inc. Common Stock,,United States,3144301.00,3144301.0,$3.79,-0.005,-0.132%,
+52,RKDA,Arcadia Biosciences Inc. Common Stock,,United States,3148389.00,3148389.0,$1.82,-0.14,-7.143%,2015
+53,BQ,Boqii Holding Limited Class A Ordinary Shares,,United States,3208150.00,3208150.0,$1.15,0.05,4.545%,2025
+54,GNLN,Greenlane Holdings Inc. Class A Common Stock,,United States,3253512.00,3253512.0,$0.66,0.00,0.00%,2019
+55,ELAB,PMGC Holdings Inc. Common Stock,,United States,3281252.00,3281252.0,$1.01,-0.13,-11.404%,2023
+56,DRMA,Dermata Therapeutics Inc. Common Stock,,United States,3288998.00,3288998.0,$1.16,0.01,0.87%,2021
+57,GRI,GRI Bio Inc. Common Stock,,United States,3294666.00,3294666.0,$2.28,-0.26,-10.236%,2021
+58,NCPL,Netcapital Inc. Common Stock,,United States,3296118.00,3296118.0,$0.42,-0.0346,-7.611%,
+59,BTOG,Bit Origin Limited Class A Ordinary Shares,,United States,3367200.00,3367200.0,$2.28,-0.20,-8.065%,2019
+60,VEEE,Twin Vee PowerCats Co. Common Stock,,United States,3386053.00,3386053.0,$0.3928,0.0726,22.673%,2021
+61,EEIQ,EpicQuest Education Group International Limited Common Stock,,United States,3388007.00,3388007.0,$2.29,-0.12,-4.979%,2021
+62,BNBX,BNB Plus Corp. Common Stock,,United States,3398676.00,3398676.0,$0.6239,-0.0574,-8.425%,
+63,IVDA,Iveda Solutions Inc. Common Stock,,United States,3404305.00,3404305.0,$0.3056,-0.0079,-2.52%,
+64,VSTD,Vestand Inc. Class A Common Stock,,United States,3489388.00,3489388.0,$0.2453,0.001,0.409%,2022
+65,OGEN,Oragenics Inc. Common Stock,,United States,3537973.00,3537973.0,$0.8295,-0.0022,-0.265%,
+66,TRUG,TruGolf Holdings Inc. Class A Common Stock,,United States,3628210.00,3628210.0,$0.7174,-0.0221,-2.989%,2021
+67,NCL,Northann Corp. Common Stock,,United States,3661640.00,3661640.0,$0.161,-0.003,-1.829%,2023
+68,SBLX,StableX Technologies Inc. Common Stock,,United States,3669057.00,3669057.0,$2.52,0.10,4.132%,
+69,SXTP,60 Degrees Pharmaceuticals Inc. Common Stock,,United States,3732770.00,3732770.0,$2.36,-0.68,-22.368%,2023
+70,ACXP,Acurx Pharmaceuticals Inc. Common Stock,,United States,3769141.00,3769141.0,$1.48,-0.05,-3.268%,2021
+71,SLE,Super League Enterprise Inc. Common Stock,,United States,3782800.00,3782800.0,$3.95,-0.08,-1.985%,2019
+72,AQB,AquaBounty Technologies Inc. Common Stock,,United States,3799366.00,3799366.0,$0.9798,-0.0201,-2.01%,
+73,POLA,Polar Power Inc. Common Stock,,United States,3801907.00,3801907.0,$1.43,-0.08,-5.298%,2016
+74,MTNB,Matinas Biopharma Holdings Inc. Common Stock,,United States,3866136.00,3866136.0,$0.6035,-0.015,-2.425%,2017
+75,SDOT,Sadot Group Inc. Common Stock,,United States,3901559.00,3901559.0,$2.11,-0.05,-2.315%,2020
+76,EZRA,Reliance Global Group Inc. Common Stock,,United States,4061806.00,4061806.0,$0.2239,0.0053,2.425%,
+77,DCOY,Decoy Therapeutics Inc. Common Stock,,United States,4214195.00,4214195.0,$0.6601,-0.0009,-0.136%,2015
+78,INDP,Indaptus Therapeutics Inc. Common Stock,,United States,4215569.00,4215569.0,$1.88,-0.22,-10.476%,
+79,BIAF,bioAffinity Technologies Inc. Common Stock,,United States,4276923.00,4276923.0,$0.9507,-0.1093,-10.311%,2022
+80,GBR,New Concept Energy Inc Common Stock,,United States,4477612.00,4477612.0,$0.8725,-0.1575,-15.291%,1993
+81,NDRA,ENDRA Life Sciences Inc. Common Stock,,United States,4490798.00,4490798.0,$3.85,-0.07,-1.786%,2017
+82,AMIX,Autonomix Medical Inc. Common Stock,,United States,4510114.00,4510114.0,$0.3953,-0.0108,-2.659%,2024
+83,XHLD,TEN Holdings Inc. Common Stock,,United States,4518703.00,4518703.0,$1.52,0.00,0.00%,2025
+84,REVB,Revelation Biosciences Inc. Common Stock,,United States,4576117.00,4576117.0,$1.23,-0.06,-4.651%,2020
+85,ASTC,Astrotech Corporation (DE) Common Stock,,United States,4608457.00,4608457.0,$2.62,-0.12,-4.38%,
+86,JTAI,Jet.AI Inc. Common Stock,,United States,4616042.00,4616042.0,$0.1015,-0.0116,-10.256%,2021
+87,GNPX,Genprex Inc. Common Stock,,United States,4637788.00,4637788.0,$2.00,0.01,0.503%,2018
+88,ULY,Urgent.ly Inc. Common Stock,,United States,4644803.00,4644803.0,$2.12,0.10,4.95%,
+89,FCUV,Focus Universal Inc. Common Stock,,United States,4685989.00,4685989.0,$4.75,-0.26,-5.19%,
+90,SNOA,Sonoma Pharmaceuticals Inc. Common Stock,,United States,4759186.00,4759186.0,$2.75,-0.09,-3.169%,2007
+91,TBH,Brag House Holdings Inc. Common Stock,,United States,4768530.00,4768530.0,$0.2276,-0.014,-5.795%,2025
+92,SUNE,SUNation Energy Inc. Common Stock,,United States,4837392.00,4837392.0,$1.42,-0.05,-3.401%,
+93,SOPA,Society Pass Incorporated Common Stock,,United States,4920775.00,4920775.0,$0.647,-0.0295,-4.361%,2021
+94,VIVS,VivoSim Labs Inc. Common Stock,,United States,5007287.00,5007287.0,$1.92,-0.28,-12.727%,
+95,APVO,Aptevo Therapeutics Inc. Common Stock,,United States,5109312.00,5109312.0,$6.66,-0.43,-6.065%,
+96,HCWC,Healthy Choice Wellness Corp. Class A Common Stock,,United States,5217203.00,5217203.0,$0.2872,-0.0168,-5.526%,2024
+97,SOWG,Sow Good Inc. Common Stock,,United States,5291402.00,5291402.0,$0.397,-0.0243,-5.768%,
+98,CAPS,Capstone Holding Corp. Common Stock,,United States,5296412.00,5296412.0,$0.5828,-0.0193,-3.205%,
+99,CYCN,Cyclerion Therapeutics Inc. Common Stock,,United States,5299174.00,5299174.0,$1.35,0.05,3.846%,
+100,QNCX,Quince Therapeutics Inc. Common Stock,,United States,5300878.00,5300878.0,$0.0952,-0.0036,-3.644%,2019
